@@ -6,7 +6,7 @@ import org.firstinspires.ftc.teamcode.utils.configurations.genericConfigurations
 import org.firstinspires.ftc.teamcode.utils.configurations.motorControlModeConfiguration.MotorPercentageModeConfiguration
 
 object ExampleConstants {
-
+/*
     object Identification {
         val motorId = "simpleMotor"
     }
@@ -27,4 +27,5 @@ object ExampleConstants {
             .withGenericMotorConfiguration(genericConfiguration)
             .withControlModeConfiguration(controlModeConfiguration)
     }
+ */
 }

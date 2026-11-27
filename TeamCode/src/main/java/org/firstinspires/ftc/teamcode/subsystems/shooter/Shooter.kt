@@ -16,7 +16,7 @@ class Shooter(hardwareMap: HardwareMap) : SubsystemBase() {
     }
 
     private fun configMotor() {
-        motor.applyConfigurationAndResetEncoder(ShooterConstants.Configuration)
+        motor.applyConfigurationAndResetEncoder(ShooterConstants.Configuration.configuration)
     }
 
     fun turnOnShooter() {

@@ -8,7 +8,7 @@ import org.firstinspires.ftc.teamcode.utils.configurations.motorControlModeConfi
 import org.firstinspires.ftc.teamcode.utils.devices.OpMotorEx
 
 class ExampleSubsystem(hardwareMap: HardwareMap): SubsystemBase() {
-
+/*
     private val motor: OpMotorEx
 
     init {
@@ -23,4 +23,5 @@ class ExampleSubsystem(hardwareMap: HardwareMap): SubsystemBase() {
     fun disableMotor() {
         motor.stopMotor()
     }
+ */
 }
