@@ -19,6 +19,7 @@ object TankDriveConstants {
         const val LEFT_MOTOR_ID = "leftMotor"
     }
 
+    // TODO Fill out your tank drive physical description. 
     object PhysicalCharacteristics {
         const val GEAR_RATIO = 1.0
         const val COUNTS_PER_REV = 28.0
@@ -30,6 +31,7 @@ object TankDriveConstants {
     }
 
     @Configurable
+    // TODO Adjust depending on your motors.
     object Tunables {
         @JvmField
         var leftDriveCoefficients = PIDCoefficients(0.05, 0.0, 0.0)
@@ -80,6 +82,7 @@ object TankDriveConstants {
                 .withControlModeConfiguration(leftMotorModeConfiguration)
     }
 
+    // TODO Adjust to driver's convinience.
     object Control {
         //This value get multiplied t
         const val TURN_MULTIPLIER = 1.0
@@ -87,6 +90,7 @@ object TankDriveConstants {
     }
 
     @Configurable
+    // TODO tune autonomous.
     object Autonomous {
         @JvmField
         var b           : Double = 10.0
