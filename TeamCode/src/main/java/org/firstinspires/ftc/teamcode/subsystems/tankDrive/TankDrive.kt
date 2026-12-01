@@ -141,6 +141,7 @@ class TankDrive(
         // Creates a timer
         val timer: ElapsedTime = ElapsedTime()
 
+        // TODO Change to Solverslib's RamseteCommand
 
         return RunCommand({
             val desiredState = trajectory.sample(timer.seconds())
