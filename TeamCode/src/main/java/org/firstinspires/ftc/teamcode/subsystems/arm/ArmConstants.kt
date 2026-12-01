@@ -14,6 +14,9 @@ class ArmConstants {
     }
 
     object Configuration {
+        // TODO Add the servo range variable. It should be a ClosedRange<Angle> representing the servo's physical range.
+
+        
         //private val minAngle: Angle = Angle.fromDegrees(0.0)
         //private val maxAngle: Angle = Angle.fromDegrees(45.0)
         private val isServoInverted = false
@@ -25,7 +28,7 @@ class ArmConstants {
         private val maxVoltage = Voltage.fromVolts(12.0)
         private val PIDF = PIDFCoefficients(1.0, 0.0, 0.5, 0.3)
 
-
+        // TODO Change to ServoPositionMode instead of ServoRunToPositionMode. RTP servos work with an external absolute encoder, which a swyft servo doesn't have. OpMode will crash whne trying to initialize an encoder that deos'nt exist.
         val positionConfig = ServoRunToPositionModeConfiguration()
             .withInverted(isServoInverted)
             .withGearRatio(gearRatio)

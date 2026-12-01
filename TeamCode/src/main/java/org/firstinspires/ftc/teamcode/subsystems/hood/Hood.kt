@@ -18,6 +18,7 @@ class Hood(hardwareMap: HardwareMap) {
         motor.applyConfiguration(HoodConstants.Configuration.servoConfig)
     }
 
+    // TODO Change to servo.setServoPosition
     fun setPosition(angle: Angle) {
         motor.runToPosition(angle)
     }

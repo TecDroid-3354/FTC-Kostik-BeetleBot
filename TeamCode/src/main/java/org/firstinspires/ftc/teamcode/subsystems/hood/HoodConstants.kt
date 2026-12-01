@@ -11,7 +11,9 @@ object HoodConstants {
         val HoodId = "hoodServo"
     }
 
+    // TODO Same as Arm.kt, change the ServoRunToPositionMode to ServoPositionMode
     object Configuration {
+        // TODO Add the servo range for the ServoPositionModeConfiguration. Delete everything else.
         val positionTolerance = Angle.fromDegrees(1.0)
         val PID = PIDFCoefficients(1.0, 0.0, 0.5, 0.0)
         val absoluteMaxVoltage = Voltage.fromVolts(12.0)

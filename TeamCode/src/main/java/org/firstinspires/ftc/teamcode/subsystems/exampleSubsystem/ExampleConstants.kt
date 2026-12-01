@@ -5,8 +5,9 @@ import org.firstinspires.ftc.teamcode.utils.configurations.OpMotorExConfiguratio
 import org.firstinspires.ftc.teamcode.utils.configurations.genericConfigurations.GenericMotorConfiguration
 import org.firstinspires.ftc.teamcode.utils.configurations.motorControlModeConfiguration.MotorPercentageModeConfiguration
 
+// TODO Delete this file, it is just an example included in our team's FTC code template.
 object ExampleConstants {
-/*
+
     object Identification {
         val motorId = "simpleMotor"
     }
@@ -27,5 +28,4 @@ object ExampleConstants {
             .withGenericMotorConfiguration(genericConfiguration)
             .withControlModeConfiguration(controlModeConfiguration)
     }
- */
 }
