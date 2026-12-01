@@ -24,6 +24,7 @@ class Robot(
     telemetry: Telemetry
 ): TecDroidRobot(telemetry, hardwareMap) {
 
+    // TODO Delete the example subsystem and add the rest of them. 
     private lateinit var exampleSubsystem: ExampleSubsystem
 
     init {
@@ -45,19 +46,24 @@ class Robot(
         // Build Commands:
         // controller.button().onTrue(Command)
 
+        // TODO Create the new control bindings.
+
         controller.circle()
             .onTrue(InstantCommand({ exampleSubsystem.enableMotor() }))
             .onFalse(InstantCommand({ exampleSubsystem.disableMotor() }))
     }
 
     /* Initialize your auto commands here, set chassis alliance and starting pose */
-    override fun initAuto(startingPose: Pose) {}
+    override fun initAuto(startingPose: Pose) {
+        // TODO Set autonomous starting pose.
+    }
 
     /* When the teleop ends, declare what to do */
     override fun onEnd() {}
 
     /* Print telemetry using the pTelemetry object on RobotConstants.Telemetry. It will be printed on both Panels and Driver Hub */
     override fun printTelemetry() {
+        // TODO Correct telemetry, robot's pose won't always be 1. 
         pTelemetry.addData("Robot Pose", 1.0)
     }
 
