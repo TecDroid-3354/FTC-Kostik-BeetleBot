@@ -26,7 +26,7 @@ object IntakeConstants  {
             .withGearRatio(gearRatio)
 
         private val PID = PIDCoefficients(0.9, 0.0, 0.5) 
-        private val maxRPM = 1620.0 // TODO Validate the real max rpm (your gear ratio is 1:1 with a 6000 rpm motor, the theoretical maximum rpm is 6000.) 
+        private val maxRPM = 6000.0 
         private val feedForward = SimpleMotorFeedforward(1.0, 0.0)
 
 
